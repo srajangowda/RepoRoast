@@ -138,7 +138,7 @@ export function Footer() {
           <div>
             Designed &amp; developed by{" "}
             <a
-              href="https://srajag.vercel.app"
+              href="https://srajang.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#FAF8F3] hover:text-secondary-container underline transition-colors"
