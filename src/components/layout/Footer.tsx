@@ -135,6 +135,17 @@ export function Footer() {
 
         <div className="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md font-code-sm text-code-sm text-[#84847F]">
           <div>© {new Date().getFullYear()} REPOROAST. All rights unreserved. Rip your README.</div>
+          <div>
+            Designed &amp; developed by{" "}
+            <a
+              href="https://srajag.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#FAF8F3] hover:text-secondary-container underline transition-colors"
+            >
+              Srajan G
+            </a>
+          </div>
           <div className="flex items-center gap-space-md">
             <span>SYSTEM: OPERATIONAL</span>
             <span className="w-1.5 h-1.5 rounded-full bg-secondary-container animate-pulse" />
