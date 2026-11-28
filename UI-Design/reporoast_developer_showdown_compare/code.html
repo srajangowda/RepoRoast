@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-tertiary-container":"#84847f","primary-fixed-dim":"#c7c6c9","inverse-primary":"#c7c6c9","on-primary":"#ffffff","secondary-fixed-dim":"#b2d400","background":"#fbf9f4","surface-dim":"#dbdad5","tertiary":"#000000","on-primary-fixed-variant":"#464749","on-surface":"#1b1c19","secondary":"#546500","primary-fixed":"#e3e2e5","surface-container":"#f0eee9","surface-variant":"#e4e2dd","on-tertiary-fixed":"#1b1c19","inverse-on-surface":"#f2f1ec","surface-tint":"#5e5e61","inverse-surface":"#30312e","on-tertiary":"#ffffff","secondary-container":"#cdf22a","on-error":"#ffffff","secondary-fixed":"#cdf22a","on-secondary-fixed-variant":"#3e4c00","surface":"#fbf9f4","on-primary-fixed":"#1b1c1e","error":"#ba1a1a","primary":"#000000","surface-container-lowest":"#ffffff","error-container":"#ffdad6","on-secondary-fixed":"#171e00","tertiary-fixed":"#e4e2dd","on-primary-container":"#848386","surface-bright":"#fbf9f4","on-surface-variant":"#45474a","primary-container":"#1b1c1e","outline-variant":"#c6c6ca","surface-container-highest":"#e4e2dd","tertiary-container":"#1b1c19","tertiary-fixed-dim":"#c8c6c1","outline":"#76777b","on-background":"#1b1c19","on-tertiary-fixed-variant":"#474743","surface-container-low":"#f5f3ee","surface-container-high":"#eae8e3","on-secondary-container":"#596c00","on-error-container":"#93000a","on-secondary":"#ffffff"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-sm":"0.5rem","gutter-mobile":"1rem","gutter":"1.5rem","space-md":"1rem","space-2xl":"4rem","space-lg":"1.5rem","margin-mobile":"1.25rem","space-3xl":"6rem","margin":"3rem","space-xs":"0.25rem","space-xl":"2.5rem"},fontFamily:{"code-md":["JetBrains Mono"],"body-lg":["Inter"],"headline-md":["Anton"],eyebrow:["Space Grotesk"],"headline-lg-mobile":["Anton"],"headline-sm":["Anton"],"headline-lg":["Anton"],"display-xl-mobile":["Anton"],"body-md":["Inter"],"display-lg":["Anton"],"body-sm":["Inter"],"display-xl":["Anton"],"display-lg-mobile":["Anton"],"code-sm":["JetBrains Mono"],"code-lg":["JetBrains Mono"],"label-md":["Space Grotesk"]},fontSize:{"code-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"body-lg":["18px",{lineHeight:"28px",fontWeight:"400"}],"headline-md":["32px",{lineHeight:"34px",letterSpacing:"0em",fontWeight:"400"}],eyebrow:["11px",{lineHeight:"14px",letterSpacing:"0.12em",fontWeight:"700"}],"headline-lg-mobile":["32px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"400"}],"headline-sm":["24px",{lineHeight:"26px",letterSpacing:"0em",fontWeight:"400"}],"headline-lg":["48px",{lineHeight:"46px",letterSpacing:"-0.01em",fontWeight:"400"}],"display-xl-mobile":["56px",{lineHeight:"54px",letterSpacing:"-0.02em",fontWeight:"400"}],"body-md":["16px",{lineHeight:"26px",fontWeight:"400"}],"display-lg":["72px",{lineHeight:"68px",letterSpacing:"-0.02em",fontWeight:"400"}],"body-sm":["14px",{lineHeight:"22px",fontWeight:"400"}],"display-xl":["96px",{lineHeight:"92px",letterSpacing:"-0.02em",fontWeight:"400"}],"display-lg-mobile":["40px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"400"}],"code-sm":["12px",{lineHeight:"16px",fontWeight:"400"}],"code-lg":["18px",{lineHeight:"24px",fontWeight:"500"}],"label-md":["14px",{lineHeight:"18px",letterSpacing:"0.06em",fontWeight:"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-primary"><header class="fixed top-0 left-0 right-0 z-50 bg-[#FAF8F3]/95 backdrop-blur-md border-b border-[#E4E0D6]"><div class="h-20 max-w-[1440px] mx-auto px-gutter-mobile lg:px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm shrink-0"><img alt="RepoRoast Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAiFd-qcJdSPqK58pApJuJqaJCgTL2tsSpZ1eW_1qjAGpb8tPjClL9A5oh167mD7tv2AgJdwCJWma0O5KpOyN1N3Nxu39P1hvj4ZYE-lbG9DJl1DDEr-kkOTp6O8zu_PWVK_wYbXtFNEjuO8aXToV6GxnObTQZViw2rGGh4FjZZxCGv6bCxhTDo5-QLrppRkDrJTBkCY_3L_39UsbPhuMDUncDWnHdk7SWWAEnvig9-dQ"/><a class="flex items-baseline font-headline-sm text-headline-sm uppercase tracking-tight text-primary transition-opacity hover:opacity-80" data-path="how-it-works" href="#">REPOROAST<span class="inline-block w-2.5 h-2.5 rounded-full bg-secondary-container ml-1"></span></a></div><nav class="hidden md:flex items-center gap-space-lg" data-active-classes="text-primary font-bold"><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors" data-path="how-it-works" href="#">How it works</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors" data-path="examples" href="#">Examples</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors" data-path="compare" href="#">Compare</a><a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors" data-path="pricing" href="#">Pricing</a></nav><div class="flex items-center gap-space-sm sm:gap-space-md shrink-0"><a class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-primary/20 bg-surface-container-lowest font-code-sm text-code-sm text-on-surface hover:border-primary transition-colors" href="#"><span class="material-symbols-outlined text-[16px]">star</span><span>4.2k</span></a><a class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[#08090B] text-surface font-label-md text-label-md uppercase tracking-wider hover:bg-secondary-container hover:text-primary transition-all duration-200 shadow-[2px_2px_0px_#08090B]" data-path="analyze-now" href="#">Analyze now →</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Interactive script for dynamic comparison tweaks -->
+<script>
+    function copyBattleLink(btn) {
+      const originalText = btn.innerHTML;
+      navigator.clipboard?.writeText(window.location.href);
+      btn.innerHTML = '<span class="material-symbols-outlined text-[16px]">check</span> Copied URL!';
+      setTimeout(() => {
+        btn.innerHTML = originalText;
+      }, 2000);
+    }
+
+    function switchWinnerCard(profile) {
+      const banner = document.getElementById('arbitration-callout');
+      if (banner) {
+        banner.classList.add('scale-[0.99]');
+        setTimeout(() => banner.classList.remove('scale-[0.99]'), 150);
+      }
+    }
+  </script>
+<!-- HERO / BATTLE SEED INPUT SECTION -->
+<section class="w-full bg-surface pt-space-xl lg:pt-space-2xl pb-space-2xl px-gutter-mobile lg:px-margin border-b border-surface-variant relative overflow-hidden">
+<!-- Atmospheric subtle grid watermark -->
+<div class="absolute inset-0 opacity-[0.03] pointer-events-none" style="background-size: 32px 32px; background-image: radial-gradient(circle, #08090B 1px, transparent 1px);"></div>
+<div class="max-w-[1440px] mx-auto flex flex-col items-center text-center relative z-10">
+<!-- Eyebrow Tracker -->
+<div class="inline-flex items-center gap-space-xs px-3.5 py-1.5 rounded-full bg-surface-container-high border border-outline-variant/40 mb-space-md">
+<span class="w-2 h-2 rounded-full bg-secondary-container animate-ping"></span>
+<span class="w-2 h-2 rounded-full bg-secondary-container -ml-3"></span>
+<span class="font-eyebrow text-eyebrow uppercase tracking-[0.14em] text-primary">HEAD-TO-HEAD AUDIT // REPO DUEL</span>
+</div>
+<!-- Giant Monolithic Headline -->
+<h1 class="font-display-xl-mobile lg:font-display-xl text-display-xl-mobile lg:text-display-xl uppercase tracking-tight text-primary mt-space-xs leading-none">
+        DEV ROAST BATTLE<span class="text-secondary-container">.</span>
+</h1>
+<!-- High-Tension Subtitle -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mt-space-md font-normal leading-relaxed">
+        Pit two GitHub profiles against each other. Line-by-line repo telemetry, brutal README audit scores, and unapologetic AI verdicts to crown the superior engineer.
+      </p>
+<!-- Comparison Dual Input Module (64px per input with tactile hard brutalist shadow) -->
+<div class="w-full max-w-4xl mt-space-2xl bg-surface-container-lowest p-space-md lg:p-space-lg rounded-[24px] border border-surface-variant shadow-[4px_4px_0px_#08090B] relative">
+<form class="flex flex-col lg:flex-row items-center justify-between gap-space-md" onsubmit="event.preventDefault();">
+<!-- Contender 1 Input -->
+<div class="relative w-full flex-1 flex items-center bg-surface-container-low rounded-full border border-primary px-4 h-16 transition-all focus-within:ring-2 focus-within:ring-secondary-container focus-within:bg-surface-container-lowest">
+<span class="font-code-md text-code-md text-outline font-medium select-none pr-1">github.com/</span>
+<input aria-label="First GitHub username" class="w-full bg-transparent font-code-lg text-code-lg text-primary focus:outline-none placeholder-outline" type="text" value="alexdev"/>
+<div class="flex items-center gap-2 pl-2 border-l border-outline-variant/60 shrink-0">
+<img class="w-9 h-9 rounded-full object-cover border border-primary shrink-0" data-alt="Editorial close-up portrait of software engineer Alex with dramatic side lighting and a minimalist black crew neck, neutral gaze against a concrete backdrop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCICilWDG7Jxw_ozErUmzGYGBB0uiPjvOrF6C34WCZf5fzt7VhYzLgZz3ZSKXztABmLDIhFuLTeu-QVoQrMHtqY7A7fpiYAGagQJ-A6IeYJkYWrmLEOkE8pZB4fP_4fCJmVjf7wV6dALzcxbCZkIyYPT2sh5QocCdaILsu5l_vcyeYo7kjX_mNFzQeED3ex0Id4nbZvgVEg75-LjrZOtOEUrQgwFU0n1nQll2h2o5EE"/>
+<span class="font-code-sm text-code-sm font-semibold text-primary hidden sm:inline">ALEX</span>
+</div>
+</div>
+<!-- Central VS Flare -->
+<div class="shrink-0 relative flex items-center justify-center -my-2 lg:my-0">
+<div class="w-14 h-14 rounded-full bg-secondary-container border border-primary flex items-center justify-center shadow-[2px_2px_0px_#08090B] z-10">
+<span class="font-headline-sm text-headline-sm tracking-tight text-primary leading-none">VS</span>
+</div>
+<!-- Horizontal strike accent (Desktop only) -->
+<div class="hidden lg:block absolute w-8 h-[2px] bg-primary/20 -z-0"></div>
+</div>
+<!-- Contender 2 Input -->
+<div class="relative w-full flex-1 flex items-center bg-surface-container-low rounded-full border border-primary px-4 h-16 transition-all focus-within:ring-2 focus-within:ring-secondary-container focus-within:bg-surface-container-lowest">
+<span class="font-code-md text-code-md text-outline font-medium select-none pr-1">github.com/</span>
+<input aria-label="Second GitHub username" class="w-full bg-transparent font-code-lg text-code-lg text-primary focus:outline-none placeholder-outline" type="text" value="elena-codes"/>
+<div class="flex items-center gap-2 pl-2 border-l border-outline-variant/60 shrink-0">
+<img class="w-9 h-9 rounded-full object-cover border border-primary shrink-0" data-alt="Monochrome studio portrait of female software architect Elena wearing wireframe glasses with sharp dramatic lighting on dark textured slate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqMPEyx5JIQN-zKgkWmZVeWYiuObqIgVIvsg3AY_pCW54W2nm75qNGLLoxjeXyefTCLFd-_-2CZ0pWWu9_DdkniGVKtzvn14kv6iGWyEdMK-leCDUPaMjvnG1xej0ONVwRhsooXkgKI_AP_vRA0tIQVnSKP89tEyLFjpM59pqCTWBIl9LAX2z0tY2F3RyFfrLFnY_vK5CyyoDKWBaX_M2-qNJuy28KwXou57mnB43z"/>
+<span class="font-code-sm text-code-sm font-semibold text-primary hidden sm:inline">ELENA</span>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full lg:w-auto h-16 px-8 rounded-full bg-primary hover:bg-secondary-container text-surface hover:text-primary transition-all duration-200 flex items-center justify-center gap-3 shrink-0 shadow-[3px_3px_0px_#546500] group cursor-pointer" type="submit">
+<span class="font-label-md text-label-md uppercase tracking-wider font-bold">COMPARE REPOS</span>
+<span class="font-headline-sm text-secondary-container group-hover:text-primary transition-colors leading-none">→</span>
+</button>
+</form>
+<!-- Under-bar Live Metrics Tracker -->
+<div class="mt-space-md pt-space-sm border-t border-surface-variant flex flex-wrap items-center justify-between text-on-surface-variant font-code-sm text-code-sm">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>2,410 DUELS RUN TODAY</span>
+<span class="text-outline">/</span>
+<span>100% PUBLIC TELEMETRY</span>
+</div>
+<div class="flex items-center gap-4 mt-2 sm:mt-0 font-medium">
+<span class="text-primary hover:underline cursor-pointer">Quick fill: torvalds vs gaearon</span>
+<span class="text-outline">•</span>
+<span class="text-primary hover:underline cursor-pointer">antfu vs tj</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 1: TOP MATCHUP OVERVIEW (HERO CARDS) -->
+<section class="w-full bg-surface-container-low py-space-2xl px-gutter-mobile lg:px-margin border-b border-surface-variant">
+<div class="max-w-[1440px] mx-auto">
+<!-- Section Title & Status -->
+<div class="flex flex-col sm:flex-row items-start sm:items-end justify-between pb-space-lg gap-space-md">
+<div>
+<span class="font-eyebrow text-eyebrow uppercase tracking-[0.14em] text-secondary font-bold">MATCHUP CARD // LIVE VERDICT</span>
+<h2 class="font-headline-lg text-headline-lg text-primary uppercase mt-1">THE TALE OF THE COMMITS</h2>
+</div>
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface border border-outline-variant font-code-sm text-code-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+<span>AUDIT COMPLETED: 4 SECONDS AGO</span>
+</div>
+</div>
+<!-- Bento Grid Matchup Cards -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-stretch">
+<!-- Contender 1: Alex Rivera (Midnight Black Card) -->
+<div class="lg:col-span-5 bg-[#08090B] text-[#FAF8F3] p-space-lg lg:p-space-xl rounded-[24px] border border-[#24262B] shadow-[4px_4px_0px_#08090B] flex flex-col justify-between relative group hover:border-[#45474A] transition-all">
+<div class="space-y-space-md">
+<!-- Header with Avatar & Score -->
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-center gap-space-md">
+<img class="w-16 h-16 rounded-full object-cover border-2 border-[#24262B]" data-alt="Detailed portrait of developer Alex Rivera in high-contrast black and white styling, wearing tech hoodie and confident expression with architectural line graphics in the blurred background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByahLgb2MCsG52_xzCoooQO4Kz3VoJvaVVfyINcfvH1Bm1N1a8DnMdvn6S9it5Yp-xT00nV4I9osXxDC6NVujIKb--Bi1A2JEeVBbLnG5HNlU97ciV7J49OLnKdmxBwqRMpDd6Jj4idmJLyrs4Dfgey2se47DT7BTu6SdW7tNRDDBZa-xE5P82yiW7Y8G71bGUCZhTuFYW-ZYSMRCGR2VA5CAI4NZ0v3z_v5e60eDg"/>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-[#FAF8F3] uppercase tracking-wide">Alex Rivera</h3>
+<a class="font-code-md text-code-md text-secondary-container hover:underline block" href="#">@alexdev</a>
+</div>
+</div>
+<!-- Giant Diagnostic Score Badge -->
+<div class="text-right">
+<div class="inline-flex flex-col items-center justify-center min-w-[76px] h-[76px] px-3 rounded-2xl bg-[#1B1C1E] border border-[#24262B]">
+<span class="font-headline-lg text-headline-lg text-secondary-container leading-none">82</span>
+<span class="font-eyebrow text-[10px] text-[#84847F] uppercase tracking-widest mt-0.5">ROAST SCORE</span>
+</div>
+</div>
+</div>
+<!-- Verdict Pill -->
+<div class="pt-space-xs">
+<span class="font-eyebrow text-eyebrow uppercase tracking-[0.14em] text-[#84847F] block">AI Classification</span>
+<div class="font-headline-md text-headline-md text-[#FAF8F3] uppercase tracking-tight mt-1">
+                RECRUITER READY
+              </div>
+</div>
+<!-- Profile Narrative Excerpt -->
+<p class="font-body-md text-body-md text-[#FAF8F3]/80 leading-relaxed">
+              "Low ego, immense systems craft. Builds multi-threaded Rust message brokers that never crash, but writes documentation like an encrypted telegram from 1984."
+            </p>
+<!-- Diagnostic Quick Tags -->
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-3 py-1 rounded-full bg-[#1B1C1E] border border-[#24262B] font-code-sm text-code-sm text-[#FAF8F3]">Staff Systems Architect</span>
+<span class="px-3 py-1 rounded-full bg-[#1B1C1E] border border-[#24262B] font-code-sm text-code-sm text-secondary-container">Rust / Go / C++</span>
+<span class="px-3 py-1 rounded-full bg-[#1B1C1E] border border-[#24262B] font-code-sm text-code-sm text-[#FAF8F3]">42 Public Repos</span>
+<span class="px-3 py-1 rounded-full bg-[#1B1C1E] border border-[#24262B] font-code-sm text-code-sm text-[#84847F]">Top 4.0% Percentile</span>
+</div>
+</div>
+<!-- Bottom Telemetry Spark -->
+<div class="pt-space-lg mt-space-lg border-t border-[#24262B] grid grid-cols-3 gap-2 text-center">
+<div>
+<span class="font-eyebrow text-[10px] text-[#84847F] uppercase block">STARS</span>
+<span class="font-code-lg text-code-lg text-[#FAF8F3] font-bold">1,840</span>
+</div>
+<div>
+<span class="font-eyebrow text-[10px] text-[#84847F] uppercase block">STREAK</span>
+<span class="font-code-lg text-code-lg text-secondary-container font-bold">42 Days</span>
+</div>
+<div>
+<span class="font-eyebrow text-[10px] text-[#84847F] uppercase block">CI PASS</span>
+<span class="font-code-lg text-code-lg text-[#FAF8F3] font-bold">99.4%</span>
+</div>
+</div>
+</div>
+<!-- Center Advantage Pillar (Desktop 2 cols) -->
+<div class="lg:col-span-2 flex flex-col items-center justify-center py-6 px-4 bg-surface rounded-[24px] border border-surface-variant relative shadow-sm">
+<div class="w-full flex flex-col items-center text-center space-y-space-md">
+<div class="w-12 h-12 rounded-full bg-secondary-container/20 border border-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-[24px]">trophy</span>
+</div>
+<div>
+<span class="font-eyebrow text-eyebrow uppercase tracking-[0.14em] text-outline block">POINT SPREAD</span>
+<div class="font-headline-lg text-headline-lg text-primary leading-tight mt-1">+6 PTS</div>
+<span class="font-code-sm text-code-sm text-secondary font-bold block mt-1">ADVANTAGE ELENA</span>
+</div>
+<!-- Directional graphic comparison sparkline SVG -->
+<div class="w-full px-2 py-3 bg-surface-container rounded-xl">
+<svg class="w-full h-12 text-primary" fill="none" preserveaspectratio="none" viewbox="0 0 100 40">
+<path d="M5 25 C 25 28, 45 32, 65 12 C 80 5, 95 8, 95 8" stroke="#08090B" stroke-dasharray="3 3" stroke-width="2"></path>
+<path d="M5 30 C 30 25, 50 18, 70 8 C 85 4, 95 2, 95 2" stroke="#546500" stroke-width="3"></path>
+<circle cx="95" cy="2" fill="#546500" r="3"></circle>
+</svg>
+<div class="flex justify-between font-code-sm text-[10px] text-outline mt-1 font-mono">
+<span>82 ALEX</span>
+<span class="text-secondary font-bold">88 ELENA</span>
+</div>
+</div>
+<div class="text-center">
+<span class="font-code-sm text-code-sm text-on-surface-variant block">Primary separator:</span>
+<span class="font-label-md text-label-md uppercase text-primary font-bold">Documentation &amp; Demo Polish</span>
+</div>
+</div>
+</div>
+<!-- Contender 2: Elena Rostova (Winner Midnight Black Card) -->
+<div class="lg:col-span-5 bg-[#08090B] text-[#FAF8F3] p-space-lg lg:p-space-xl rounded-[24px] border-2 border-secondary-container shadow-[4px_4px_0px_#CDF22A] flex flex-col justify-between relative group transition-all">
+<!-- Absolute Winner Ribbon Badge -->
+<div class="absolute -top-3.5 right-6 px-4 py-1 rounded-full bg-secondary-container text-primary font-headline-sm text-[14px] uppercase tracking-wider font-bold shadow-[2px_2px_0px_#08090B] flex items-center gap-1.5">
+<span>👑</span> OVERALL DUEL WINNER
+          </div>
+<div class="space-y-space-md">
+<!-- Header with Avatar & Score -->
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-center gap-space-md">
+<img class="w-16 h-16 rounded-full object-cover border-2 border-secondary-container" data-alt="Editorial portrait of developer Elena Rostova with modern sleek styling, intelligent sharp gaze, and neon lime lighting accents reflecting off glass surfaces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHdiYHV49jQEQed6nYZ3QPQmzuNxHqNXOhm1i1tasA-5URjph66tmM-DbXeE9cZRFhsPr8bG7La8dqcP5tAqQ3PX7Poffm_Yb_9qZLxLjVMeVf1MBWVyqkduWtgbpIZlWZEjq54bZ7oy-WcIsWuTIVI9m3JKKf1vEEOUfXz1ckSmAlANeupQsYFLUWH8TcY0Hfwd9rQBmNZBpq1tX0D2YlQw6Am3xm_SHkicXltPpR"/>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-[#FAF8F3] uppercase tracking-wide">Elena Rostova</h3>
+<a class="font-code-md text-code-md text-secondary-container hover:underline block" href="#">@elena-codes</a>
+</div>
+</div>
+<!-- Giant Diagnostic Score Badge -->
+<div class="text-right">
+<div class="inline-flex flex-col items-center justify-center min-w-[76px] h-[76px] px-3 rounded-2xl bg-secondary-container text-primary border border-secondary">
+<span class="font-headline-lg text-headline-lg leading-none text-primary">88</span>
+<span class="font-eyebrow text-[10px] text-primary uppercase tracking-widest mt-0.5">ROAST SCORE</span>
+</div>
+</div>
+</div>
+<!-- Verdict Pill -->
+<div class="pt-space-xs">
+<span class="font-eyebrow text-eyebrow uppercase tracking-[0.14em] text-secondary-container block">AI Classification</span>
+<div class="font-headline-md text-headline-md text-[#FAF8F3] uppercase tracking-tight mt-1">
+                10X ARCHITECT
+              </div>
+</div>
+<!-- Profile Narrative Excerpt -->
+<p class="font-body-md text-body-md text-[#FAF8F3]/80 leading-relaxed">
+              "Masterclass in developer brand and ergonomic software design. Her repos look like polished Stripe landing pages. Code architecture matches the visual bravura."
+            </p>
+<!-- Diagnostic Quick Tags -->
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-3 py-1 rounded-full bg-[#1B1C1E] border border-[#24262B] font-code-sm text-code-sm text-[#FAF8F3]">Distributed Systems Lead</span>
+<span class="px-3 py-1 rounded-full bg-[#1B1C1E] border border-[#24262B] font-code-sm text-code-sm text-secondary-container">TypeScript / Rust / WASM</span>
+<span class="px-3 py-1 rounded-full bg-[#1B1C1E] border border-[#24262B] font-code-sm text-code-sm text-[#FAF8F3]">68 Public Repos</span>
+<span class="px-3 py-1 rounded-full bg-[#1B1C1E] border border-[#24262B] font-code-sm text-code-sm text-secondary-container">Top 1.2% Percentile</span>
+</div>
+</div>
+<!-- Bottom Telemetry Spark -->
+<div class="pt-space-lg mt-space-lg border-t border-[#24262B] grid grid-cols-3 gap-2 text-center">
+<div>
+<span class="font-eyebrow text-[10px] text-[#84847F] uppercase block">STARS</span>
+<span class="font-code-lg text-code-lg text-secondary-container font-bold">5,210</span>
+</div>
+<div>
+<span class="font-eyebrow text-[10px] text-[#84847F] uppercase block">STREAK</span>
+<span class="font-code-lg text-code-lg text-[#FAF8F3] font-bold">29 Days</span>
+</div>
+<div>
+<span class="font-eyebrow text-[10px] text-[#84847F] uppercase block">CI PASS</span>
+<span class="font-code-lg text-code-lg text-[#FAF8F3] font-bold">96.8%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: CATEGORY-BY-CATEGORY DIAGNOSTIC MATRIX -->
+<section class="w-full bg-surface py-space-3xl px-gutter-mobile lg:px-margin border-b border-surface-variant">
+<div class="max-w-[1440px] mx-auto">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between pb-space-xl border-b border-surface-variant gap-space-md">
+<div>
+<span class="font-eyebrow text-eyebrow uppercase tracking-[0.14em] text-secondary font-bold">DEEP INSPECTION MATRIX</span>
+<h2 class="font-headline-lg text-headline-lg text-primary uppercase mt-1">HEAD-TO-HEAD BREAKDOWN</h2>
+</div>
+<!-- Legend Indicator -->
+<div class="flex items-center gap-space-md p-3 bg-surface-container rounded-xl border border-surface-variant">
+<div class="flex items-center gap-2">
+<span class="w-3.5 h-3.5 rounded bg-primary"></span>
+<span class="font-code-sm text-code-sm text-primary font-bold">@alexdev</span>
+</div>
+<span class="text-outline">vs</span>
+<div class="flex items-center gap-2">
+<span class="w-3.5 h-3.5 rounded bg-secondary-container border border-secondary"></span>
+<span class="font-code-sm text-code-sm text-primary font-bold">@elena-codes</span>
+</div>
+</div>
+</div>
+<!-- Comparison Rows Stack -->
+<div class="divide-y divide-surface-variant">
+<!-- ROW 1: Profile README & Positioning -->
+<div class="py-space-xl grid grid-cols-1 lg:grid-cols-12 gap-space-md items-center">
+<div class="lg:col-span-4 space-y-1">
+<span class="font-code-sm text-code-sm text-secondary font-semibold">01 // PROFILE AUDIT</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase">README &amp; Positioning</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Hero bio, headline clarity, architecture diagram inclusion, and initial developer impression.
+            </p>
+</div>
+<div class="lg:col-span-5 space-y-3">
+<!-- Alex bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-code-sm text-code-sm font-medium">
+<span class="text-primary">@alexdev</span>
+<span class="text-primary font-bold">78 / 100</span>
+</div>
+<div class="w-full h-3 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-700" style="width: 78%;"></div>
+</div>
+</div>
+<!-- Elena bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-code-sm text-code-sm font-medium">
+<span class="text-secondary font-bold">@elena-codes (WINNER)</span>
+<span class="text-primary font-bold">94 / 100</span>
+</div>
+<div class="w-full h-3 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container rounded-full border border-secondary transition-all duration-700" style="width: 94%;"></div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-3 bg-surface-container p-4 rounded-xl border border-surface-variant">
+<div class="inline-flex items-center gap-1.5 text-secondary font-label-md text-[13px] uppercase font-bold mb-1">
+<span>👑</span> WINNER: @elena-codes (+16)
+            </div>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+              Elena's interactive SVG diagrams and crisp one-line value propositions demolish Alex's unformatted wall of markdown text.
+            </p>
+</div>
+</div>
+<!-- ROW 2: Repository Quality & Architecture -->
+<div class="py-space-xl grid grid-cols-1 lg:grid-cols-12 gap-space-md items-center">
+<div class="lg:col-span-4 space-y-1">
+<span class="font-code-sm text-code-sm text-secondary font-semibold">02 // CODE HYGIENE</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase">Repo Quality &amp; Architecture</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              CI/CD automation, directory structuring, release tagging, and zero-warning compilation.
+            </p>
+</div>
+<div class="lg:col-span-5 space-y-3">
+<!-- Alex bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-code-sm text-code-sm font-medium">
+<span class="text-primary font-bold">@alexdev (WINNER)</span>
+<span class="text-primary font-bold">88 / 100</span>
+</div>
+<div class="w-full h-3 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-700" style="width: 88%;"></div>
+</div>
+</div>
+<!-- Elena bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-code-sm text-code-sm font-medium">
+<span class="text-on-surface-variant">@elena-codes</span>
+<span class="text-primary font-bold">82 / 100</span>
+</div>
+<div class="w-full h-3 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container rounded-full border border-secondary transition-all duration-700" style="width: 82%;"></div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-3 bg-surface-container p-4 rounded-xl border border-surface-variant">
+<div class="inline-flex items-center gap-1.5 text-primary font-label-md text-[13px] uppercase font-bold mb-1">
+<span>👑</span> WINNER: @alexdev (+6)
+            </div>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+              Alex demonstrates surgical CI/CD discipline, zero cargo warnings, automated fuzzing tests, and automated semver changelogs.
+            </p>
+</div>
+</div>
+<!-- ROW 3: Activity Cadence & Consistency -->
+<div class="py-space-xl grid grid-cols-1 lg:grid-cols-12 gap-space-md items-center">
+<div class="lg:col-span-4 space-y-1">
+<span class="font-code-sm text-code-sm text-secondary font-semibold">03 // MOMENTUM</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase">Activity Cadence &amp; Consistency</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Commit frequency over the past 365 days, pull request velocity, and streak durability.
+            </p>
+</div>
+<div class="lg:col-span-5 space-y-3">
+<!-- Alex bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-code-sm text-code-sm font-medium">
+<span class="text-primary font-bold">@alexdev (WINNER)</span>
+<span class="text-primary font-bold">91 / 100</span>
+</div>
+<div class="w-full h-3 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-700" style="width: 91%;"></div>
+</div>
+</div>
+<!-- Elena bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-code-sm text-code-sm font-medium">
+<span class="text-on-surface-variant">@elena-codes</span>
+<span class="text-primary font-bold">89 / 100</span>
+</div>
+<div class="w-full h-3 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container rounded-full border border-secondary transition-all duration-700" style="width: 89%;"></div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-3 bg-surface-container p-4 rounded-xl border border-surface-variant">
+<div class="inline-flex items-center gap-1.5 text-primary font-label-md text-[13px] uppercase font-bold mb-1">
+<span>👑</span> WINNER: @alexdev (+2)
+            </div>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+              Razor-thin edge: Alex's unbroken 42-day cadence and zero weekend gap-dropping edge out Elena's burst-and-coast release pattern.
+            </p>
+</div>
+</div>
+<!-- ROW 4: Documentation & README Depth -->
+<div class="py-space-xl grid grid-cols-1 lg:grid-cols-12 gap-space-md items-center">
+<div class="lg:col-span-4 space-y-1">
+<span class="font-code-sm text-code-sm text-secondary font-semibold">04 // ERGONOMICS</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase">Documentation &amp; README Depth</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Quickstart code snippets, copy-paste testability, OpenAPI specs, and troubleshooting faqs.
+            </p>
+</div>
+<div class="lg:col-span-5 space-y-3">
+<!-- Alex bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-code-sm text-code-sm font-medium">
+<span class="text-on-surface-variant">@alexdev</span>
+<span class="text-primary font-bold">74 / 100</span>
+</div>
+<div class="w-full h-3 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-700" style="width: 74%;"></div>
+</div>
+</div>
+<!-- Elena bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-code-sm text-code-sm font-medium">
+<span class="text-secondary font-bold">@elena-codes (WINNER)</span>
+<span class="text-primary font-bold">92 / 100</span>
+</div>
+<div class="w-full h-3 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container rounded-full border border-secondary transition-all duration-700" style="width: 92%;"></div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-3 bg-surface-container p-4 rounded-xl border border-surface-variant">
+<div class="inline-flex items-center gap-1.5 text-secondary font-label-md text-[13px] uppercase font-bold mb-1">
+<span>👑</span> WINNER: @elena-codes (+18)
+            </div>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+              Elena features copy-paste terminal animations, Criterion benchmark charts, and hosted interactive Swagger sandboxes.
+            </p>
+</div>
+</div>
+<!-- ROW 5: Social Proof & Star Velocity -->
+<div class="py-space-xl grid grid-cols-1 lg:grid-cols-12 gap-space-md items-center">
+<div class="lg:col-span-4 space-y-1">
+<span class="font-code-sm text-code-sm text-secondary font-semibold">05 // COMMUNITY FOOTPRINT</span>
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase">Social Proof &amp; Star Velocity</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Aggregate stargazers, forks, dependent crates/npm modules, and community issue responsiveness.
+            </p>
+</div>
+<div class="lg:col-span-5 space-y-3">
+<!-- Alex bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-code-sm text-code-sm font-medium">
+<span class="text-on-surface-variant">@alexdev</span>
+<span class="text-primary font-bold">80 / 100</span>
+</div>
+<div class="w-full h-3 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-700" style="width: 80%;"></div>
+</div>
+</div>
+<!-- Elena bar -->
+<div class="space-y-1">
+<div class="flex justify-between font-code-sm text-code-sm font-medium">
+<span class="text-secondary font-bold">@elena-codes (WINNER)</span>
+<span class="text-primary font-bold">86 / 100</span>
+</div>
+<div class="w-full h-3 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container rounded-full border border-secondary transition-all duration-700" style="width: 86%;"></div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-3 bg-surface-container p-4 rounded-xl border border-surface-variant">
+<div class="inline-flex items-center gap-1.5 text-secondary font-label-md text-[13px] uppercase font-bold mb-1">
+<span>👑</span> WINNER: @elena-codes (+6)
+            </div>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+              Elena commands 5.2k aggregate stars and 18 actively referenced packages in downstream production codebases.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: AI HEAD-TO-HEAD SYNTHESIS & ROAST VERDICT -->
+<section class="w-full bg-surface-container-low py-space-3xl px-gutter-mobile lg:px-margin border-b border-surface-variant">
+<div class="max-w-[1440px] mx-auto">
+<div class="bg-[#08090B] text-[#FAF8F3] p-space-xl lg:p-space-2xl rounded-[32px] border border-[#24262B] shadow-[8px_8px_0px_#CDF22A] transition-all relative overflow-hidden" id="arbitration-callout">
+<!-- Glowing subtle neon lime ring in background -->
+<div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-secondary-container/10 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 max-w-4xl space-y-space-md">
+<!-- Eyebrow Tag -->
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1B1C1E] border border-[#24262B]">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span class="font-code-sm text-code-sm text-secondary-container font-medium">AI ARBITRATION SUMMARY // LLAMA-405B AUDIT</span>
+</div>
+<!-- Editorial Monolithic Headline -->
+<h2 class="font-headline-lg lg:font-display-lg text-headline-lg lg:text-display-lg uppercase tracking-tight text-[#FAF8F3] leading-none">
+            TWO MONSTER ENGINEERS.<br/>
+            ONE REPO CRITIQUE GAP<span class="text-secondary-container">.</span>
+</h2>
+<!-- Detailed Roast Narrative -->
+<p class="font-body-lg text-body-lg text-[#FAF8F3]/90 leading-relaxed pt-2">
+            While Alex builds bulletproof systems infrastructure under the hood with pristine CI/CD pipelines, Elena understands the brutal truth of open-source: <span class="text-secondary-container font-semibold underline decoration-2">code that looks undocumented gets skipped.</span> Elena wins this showdown on the sheer strength of visual documentation, Mermaid diagrams, and instant zero-friction quickstarts. If Alex ported Elena's README playbook to <code class="font-code-md text-code-md px-1.5 py-0.5 rounded bg-[#1B1C1E] text-secondary-container">nexus-core</code>, this score flips instantly.
+          </p>
+<!-- Side-by-Side Achilles Heel Pills -->
+<div class="pt-space-lg grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="p-space-md rounded-2xl bg-[#1B1C1E] border border-[#24262B] space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-code-sm text-code-sm text-[#84847F]">@alexdev // FATAL FLAW</span>
+<span class="material-symbols-outlined text-error text-[18px]">warning</span>
+</div>
+<p class="font-body-sm text-body-sm text-[#FAF8F3] font-medium">
+                Wall-of-text markdown syndrome: expects users to read 400 lines of plain text before providing a runnable <code class="font-code-sm text-code-sm text-secondary-container">cargo run</code> command.
+              </p>
+</div>
+<div class="p-space-md rounded-2xl bg-[#1B1C1E] border border-[#24262B] space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-code-sm text-code-sm text-[#84847F]">@elena-codes // FATAL FLAW</span>
+<span class="material-symbols-outlined text-error text-[18px]">warning</span>
+</div>
+<p class="font-body-sm text-body-sm text-[#FAF8F3] font-medium">
+                Dependency debt neglect: 14 unmerged Dependabot PRs spanning 8 months on auxiliary modules while prioritizing landing page flare.
+              </p>
+</div>
+</div>
+<!-- Bottom Micro Stamp -->
+<div class="pt-space-md flex flex-wrap items-center justify-between gap-4 font-code-sm text-code-sm text-[#84847F] border-t border-[#24262B]">
+<span>TELEMETRY HASH: 8f9b...3c11e</span>
+<span class="text-secondary-container">CONFIDENCE INTERVAL: 98.4%</span>
+<span>MODEL: REPOROAST-v4-REASONING</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: ACTION & EXPORT DECK (STICKY / ACTION FOOTER) -->
+<section class="w-full bg-surface py-space-2xl px-gutter-mobile lg:px-margin">
+<div class="max-w-[1440px] mx-auto bg-surface-container-lowest p-space-lg lg:p-space-xl rounded-[24px] border border-surface-variant shadow-[4px_4px_0px_#08090B]">
+<div class="flex flex-col lg:flex-row items-center justify-between gap-space-lg">
+<!-- Left Deck Info -->
+<div class="space-y-1 text-center lg:text-left">
+<span class="font-eyebrow text-eyebrow uppercase tracking-[0.14em] text-secondary font-bold">EXPORT TELEMETRY</span>
+<h3 class="font-headline-md text-headline-md text-primary uppercase">SHARE THIS ROAST SHOWDOWN</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Show the internet who really writes production-grade code. Card renders with high-res OpenGraph previews.
+          </p>
+</div>
+<!-- Action Button Array -->
+<div class="flex flex-wrap items-center justify-center gap-3">
+<!-- Primary Share Card CTA -->
+<button class="px-6 py-3.5 rounded-full bg-primary hover:bg-secondary-container text-surface hover:text-primary transition-all duration-200 font-label-md text-label-md uppercase tracking-wider font-bold shadow-[2px_2px_0px_#546500] flex items-center gap-2 cursor-pointer" type="button">
+<span class="material-symbols-outlined text-[18px]">share</span>
+<span>SHARE SCORE CARD</span>
+<span class="text-secondary-container hover:text-primary">→</span>
+</button>
+<!-- Copy Link -->
+<button class="px-5 py-3.5 rounded-full bg-surface hover:bg-surface-container border border-primary text-primary transition-all duration-200 font-code-sm text-code-sm font-semibold flex items-center gap-2 cursor-pointer shadow-sm" onclick="copyBattleLink(this)" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span>COPY BATTLE LINK</span>
+</button>
+<!-- Download PNG/SVG -->
+<button class="px-5 py-3.5 rounded-full bg-surface hover:bg-surface-container border border-primary text-primary transition-all duration-200 font-code-sm text-code-sm font-semibold flex items-center gap-2 cursor-pointer shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>DOWNLOAD INFOGRAPHIC</span>
+</button>
+<!-- Try New Battle -->
+<button class="px-5 py-3.5 rounded-full bg-secondary-container text-primary hover:opacity-90 border border-secondary transition-all font-label-md text-label-md uppercase tracking-wider font-bold flex items-center gap-2 cursor-pointer" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" type="button">
+<span class="material-symbols-outlined text-[18px]">swords</span>
+<span>NEW DUEL</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-[#08090B] text-[#FAF8F3] pt-space-3xl pb-space-xl border-t border-[#24262B]"><div class="max-w-[1440px] mx-auto px-gutter-mobile lg:px-margin"><div class="grid grid-cols-1 lg:grid-cols-12 gap-space-2xl pb-space-2xl border-b border-[#24262B]"><div class="lg:col-span-5 flex flex-col justify-between space-y-space-md"><div><div class="flex items-baseline font-headline-lg text-headline-lg lg:font-display-lg lg:text-display-lg uppercase tracking-tight text-[#FAF8F3]">REPOROAST<span class="inline-block w-3 h-3 lg:w-4 lg:h-4 rounded-full bg-secondary-container ml-1.5"></span></div><p class="font-body-md text-body-md text-[#84847F] mt-space-sm max-w-sm">Dissecting developer vanity, brutal repository assessments, and unapologetic README critiques.</p></div><div class="pt-space-md"><span class="inline-flex items-center px-3 py-1 rounded-full bg-[#1B1C1E] border border-[#24262B] font-code-sm text-code-sm text-secondary-container font-medium">Built with AI. Free forever.</span></div></div><div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-space-lg"><div class="space-y-space-md"><span class="font-eyebrow text-eyebrow uppercase text-[#84847F] block">Product</span><ul class="space-y-space-sm font-label-md text-label-md text-[#FAF8F3]/80"><li><a class="hover:text-secondary-container transition-colors" data-path="features" href="#">Features</a></li><li><a class="hover:text-secondary-container transition-colors" data-path="score-breakdown" href="#">Score Breakdown</a></li><li><a class="hover:text-secondary-container transition-colors" data-path="leaderboard" href="#">Leaderboard</a></li><li><a class="hover:text-secondary-container transition-colors" data-path="reporoast---share-score-card" href="#">Share Card</a></li><li><a class="hover:text-secondary-container transition-colors" data-path="api" href="#">API</a></li></ul></div><div class="space-y-space-md"><span class="font-eyebrow text-eyebrow uppercase text-[#84847F] block">Resources</span><ul class="space-y-space-sm font-label-md text-label-md text-[#FAF8F3]/80"><li><a class="hover:text-secondary-container transition-colors" data-path="github-readme-guide" href="#">GitHub README Guide</a></li><li><a class="hover:text-secondary-container transition-colors" data-path="roast-examples" href="#">Roast Examples</a></li><li><a class="hover:text-secondary-container transition-colors" data-path="docs" href="#">Docs</a></li></ul></div><div class="space-y-space-md"><span class="font-eyebrow text-eyebrow uppercase text-[#84847F] block">Company</span><ul class="space-y-space-sm font-label-md text-label-md text-[#FAF8F3]/80"><li><a class="hover:text-secondary-container transition-colors" data-path="privacy" href="#">Privacy</a></li><li><a class="hover:text-secondary-container transition-colors" data-path="terms" href="#">Terms</a></li><li><a class="hover:text-secondary-container transition-colors" data-path="twitter" href="#">Twitter / X</a></li></ul></div></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md font-code-sm text-code-sm text-[#84847F]"><div>© 2025 REPOROAST. All rights unreserved. Rip your README.</div><div class="flex items-center gap-space-md"><span>SYSTEM: OPERATIONAL</span><span class="w-1.5 h-1.5 rounded-full bg-secondary-container animate-pulse"></span></div></div></div></footer></body></html>
